@@ -1,0 +1,13 @@
+trigger:
+-main
+pool:
+vmImage: 'ubuntu-latest'
+steps:
+-script: echo "Weclome to Azure DevOps CI/CD Pipeline"
+displayName: 'Run welcome message'
+
+-script:  |
+ echo "Building HTML project"
+ ls -la
+ displayName: 'Build project'
+ 
